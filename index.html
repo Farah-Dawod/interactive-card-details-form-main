@@ -259,19 +259,19 @@ margin: auto;
       </div>
         <div class="input-group">
            <label for="name"> Card Number</label>
-          <input class="CardNumber" maxlength="16" type="text" placeholder="e.g. 1234 5678 9123 0000">
+          <input class="CardNumber" inputmode="numeric" maxlength="16" type="text" placeholder="e.g. 1234 5678 9123 0000" >
           <P class="Wrong hidden">Wrong format, numbers only (16 digits)</P>
       </div>
         <div class="inputs">
            <label for="name"> Exp. Date (MM/YY) CVC</label>
            <div class="input-group behind"> 
             <div class="field">
-    <input type="text" placeholder="MM" maxlength="2" class="inp mm">
+    <input type="text" inputmode="numeric" placeholder="MM" maxlength="2" class="inp mm">
     <p class="Wrong hidden">Can't be blank</p>
   </div>
 
          <div class="field">
-    <input type="text" placeholder="YY" maxlength="2" class="inp yy">
+    <input type="text" inputmode="numeric" placeholder="YY" maxlength="2" class="inp yy">
     <p class="Wrong hidden">Can't be blank</p>
   </div>
 
